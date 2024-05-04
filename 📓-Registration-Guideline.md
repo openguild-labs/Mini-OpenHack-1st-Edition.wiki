@@ -48,14 +48,14 @@ For example, below is how to register as a team
 | 👨‍💻    | Your team name | Member C | | member_a#3333 | 3 |
 ```
 
-### Step 5: `Commit` your code and push to the forked Github repository
+## Step 5: `Commit` your code and push to the forked Github repository
 
 ```
 git add .
 git commit -m "Register for Mini OpenHack First Edition"
 ```
 
-### Step 6: Create a `Pull Request` to merge your changes to this repository and name your PR as `Your Team Name | Register for Mini OpenHack First Edition`
+## Step 6: Create a `Pull Request` to merge your changes to this repository and name your PR as `Your Team Name | Register for Mini OpenHack First Edition`
 
 Below is the example of the Pull Request
 
