@@ -1,4 +1,4 @@
-# Follow these below steps to learn how to register your team
+# How to register your team?
 
 - Step 1: Install Git & Github Desktop (optional) on your local device
 - Step 2: Fork this repository by click the `Fork button` on Github
