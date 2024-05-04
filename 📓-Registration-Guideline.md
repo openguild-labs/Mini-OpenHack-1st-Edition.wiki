@@ -1,5 +1,7 @@
 # How to register your team?
 
+`➡ Disclaimer`: To complete the registration process, you'll need about five minutes. The OpenGuild Team is dedicated to promoting the culture of open-source contribution among hackathon participants. By following the steps outlined below, you'll gain an understanding of how to contribute to an open-source repository on GitHub and become eligible to join our hackathon.
+
 ## Step 1: Install and setup Git on your local device
 - Visit this [documentation](https://github.com/git-guides/install-git) if you don't have Git installed on your machine yet
 - Instal [Github Desktop](https://desktop.github.com/) to interactively manage your Git project
@@ -54,5 +56,7 @@ git commit -m "Register for Mini OpenHack First Edition"
 ```
 
 ### Step 6: Create a `Pull Request` to merge your changes to this repository and name your PR as `Your Team Name | Register for Mini OpenHack First Edition`
+
+Below is the example of the Pull Request
 
 <img width="1166" alt="Screenshot 2024-04-19 at 16 23 45" src="https://github.com/openguild-labs/open-hack-rust-starter/assets/56880684/7554ca7d-da68-4a23-893a-4f2c11a78d37">
