@@ -1,39 +1,58 @@
 # How to register your team?
 
-- Step 1: Install Git & Github Desktop (optional) on your local device
-- Step 2: Fork this repository by click the `Fork button` on Github
+## Step 1: Install and setup Git on your local device
+- Visit this [documentation](https://github.com/git-guides/install-git) if you don't have Git installed on your machine yet
+- Instal [Github Desktop](https://desktop.github.com/) to interactively manage your Git project
 
-![image](https://github.com/openguild-labs/open-hack-rust-starter/assets/56880684/7fa2f01a-b523-4208-92db-d8af7a274d98)
+## Step 2: Fork this repository by click the `Fork button` on Github
+### Step 2.1: Click the fork button on the main repository
+![image](https://github.com/openguild-labs/Mini-OpenHack-1st-Edition/assets/56880684/b176d75f-b5c4-4023-9661-ee4a0f4dd526)
 
-<img width="683" alt="Screenshot 2024-04-19 at 16 20 00" src="https://github.com/openguild-labs/open-hack-rust-starter/assets/56880684/138d1d07-5c0f-4fc3-b73d-8eafae3c692d">
+### Step 2.2: Create a new forked repository
 
-- Step 3: `Clone` the forked repository to your local device using the below command
+<img width="691" alt="Screenshot 2024-05-04 at 23 03 52" src="https://github.com/openguild-labs/Mini-OpenHack-1st-Edition/assets/56880684/3a8af5b9-64e1-4727-9106-d628ad526b8b">
+
+## Step 3: `Clone` the forked repository to your local device using the below command
 
 ```
-git clone https://github.com/[name-of-your-account]/open-hack-rust-starter.git
+git clone https://github.com/[your-github-username]/Mini-OpenHack-1st-Edition.git
 ```
 
-Replace the `[name-of-your-account]` with your Github username. For example, if my username is `chungquantin`, I would do the below command to clone the repository to my local device.
+Replace the `[your-github-username]` with your Github username. For example, if my username is `gavinwood`, I would do the below command to clone the repository to my local device.
 
 ```
-git clone https://github.com/chungquantin/open-hack-rust-starter.git
+git clone https://github.com/gavinwood/Mini-OpenHack-1st-Edition.git
 ```
 
-- Step 4: Edit the `README.md` file to register for official participation
+## Step 4: Edit the `README.md` file to register for official participation
 
 Go to **Participant Registration** section and register to be the workshop participants. Add the below to the list, replace any placeholder with your personal information.
 
 ```
-| 👨‍💻    | Team Name | Team Member Name | Project idea or team overview | Discord Handle |
+| 👨‍💻    | Team Name | Team Member Name | Project idea or team overview | Discord Handle | Team Size |
 ```
 
-- Step 5: `Commit` your code and push to the forked Github repository
+### Register as an individual
+For example, below is how to register as an individual
+```
+| 👨‍💻    | Parity Technologies | Gavin Wood | Polkadot is a layer 0 protocol... | gavinwood#1234 | 1 |
+```
+
+### Register as a team
+For example, below is how to register as a team
+```
+| 👨‍💻    | Your team name | Member A | This is your team description, only need to fill in for one team member | member_a#1111 | 3 |
+| 👨‍💻    | Your team name | Member B | | member_a#2222 | 3 |
+| 👨‍💻    | Your team name | Member C | | member_a#3333 | 3 |
+```
+
+### Step 5: `Commit` your code and push to the forked Github repository
 
 ```
 git add .
-git commit -m "Register for OpenHack workshop"
+git commit -m "Register for Mini OpenHack First Edition"
 ```
 
-- Step 6: Create a `Pull Request` to merge your changes to this repository and name your PR as `Your name | Register for OpenHack workshop`
+### Step 6: Create a `Pull Request` to merge your changes to this repository and name your PR as `Your Team Name | Register for Mini OpenHack First Edition`
 
 <img width="1166" alt="Screenshot 2024-04-19 at 16 23 45" src="https://github.com/openguild-labs/open-hack-rust-starter/assets/56880684/7554ca7d-da68-4a23-893a-4f2c11a78d37">
