@@ -1,4 +1,4 @@
-## 🟧 Develop a new Substrate runtime modules 
+## 🟧 Develop a new Substrate runtime modules
 ### Deliverables
 - [x] Github repository contains your runtime module code
 - [x] Publish your runtime module to [Rust crate registry](https://crates.io/). [Learn from Tutorial](https://doc.rust-lang.org/cargo/reference/publishing.html).
@@ -20,6 +20,14 @@ In this track, we don't expect you to build a fully functional blockchain using 
 - [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library?tab=readme-ov-file): If you have developed Solidity application before, you might be familiar with [OpenZeppelin](https://www.openzeppelin.com/) which offers standard contract  that help you to speed up the contract development process. In Substrate, we have ORML which contains a set of useful runtime modules.
 
 ## 🟦 Write a new interactive tutorial for Polkadot development
+This track expects you to build an interactive tutorial that helps other developers to learn Polkadot technology easier. The tutorial can be about Polkadot SDK, XCM or Parachain Deployment...Let's be creative. 
+
+### Resources
+- [dotcodeschool](https://dotcodeschool.com/courses): Dot Code School is an interactive online school that teaches you how to build meaningful web3 applications using the Polkadot SDK. Learn how to build your own custom blockchain from zero to one hundred.
+- [Rust State Machine](https://www.shawntabrizi.com/rust-state-machine-mdbook/#introduction-to-the-rust-state-machine): This tutorial tries to directly address this by having you build a completely vanilla Rust project which does all the same tricks as the Polkadot SDK, so you know first hand what is going on behind the scenes.
+- [Substrate Kitties](https://github.com/openguild-labs/substrate-kitties): Learn to build a NFT blockchain using Substrate
+- [Google Interactive Tutorials](https://techdevguide.withgoogle.com/resources/types/interactive-tutorial/?no-filter=true)
+- [Nominated Proof of Stake Blockchain Tutorial with Substrate](https://github.com/openguild-labs/substrate-npos): Guide you how to create a layer-1 blockchain using NPOS as a consensus mechanism. 
 
 ## 🟨 Light clients & Sidecar 
 
