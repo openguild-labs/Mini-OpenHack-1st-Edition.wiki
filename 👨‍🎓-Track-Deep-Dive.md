@@ -29,7 +29,7 @@ This track expects you to build an interactive tutorial that helps other develop
 - [Google Interactive Tutorials](https://techdevguide.withgoogle.com/resources/types/interactive-tutorial/?no-filter=true)
 - [Nominated Proof of Stake Blockchain Tutorial with Substrate](https://github.com/openguild-labs/substrate-npos): Guide you how to create a layer-1 blockchain using NPOS as a consensus mechanism. 
 
-## 🟨 Light clients & Sidecar 
+## 🟨 Build an App chain on Tanssi Network
 
 ## 🟩 Developer tools & libraries for Substrate 
 
