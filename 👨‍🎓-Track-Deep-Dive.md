@@ -110,6 +110,7 @@ Unique Network provides various tools for application development.
 ### Description
 Phala Network is revolutionizing Web3 by providing dApp developers with an off-chain compute infrastructure that is truly decentralized and trustless. By connecting Smart Contracts to our off-chain programs called [Phat Contracts](https://phala-docs.vercel.app/developers/phat-contract/), developers can supercharge their dApps with seamless cross-chain integrations, connectivity to the internet, and heavy computation. Phat Contracts make your Smart Contracts even smarter, and can be integrated in minutes using our no-code developer experience [Phat Bricks](https://phala-docs.vercel.app/developers/bricks-and-blueprints/).
 ### Resources
+- [Awesome PHALA contracts](https://github.com/Phala-Network/awesome-phat-contracts?tab=readme-ov-file)
 - [PHALA SDK Documentation](https://phala-docs.vercel.app/jssdk/getting-started): The official way to integrate Phat Contract is with the [@phala/sdk](https://www.npmjs.com/package/@phala/sdk). It's based on Polkadot's @polkadot/api and @polkadot/api-contract. We suggest you let @phala/sdk manage these packages, so you don't have to include them in your package.json.
 - Learn about [Phat Contract](https://phala.network/phat-contract)
 - [Build your first AI Agent Contract](https://docs.phala.network/ai-agent-contract/getting-started/build-your-first-ai-agent-contract)
