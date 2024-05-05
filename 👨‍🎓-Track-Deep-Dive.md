@@ -58,5 +58,23 @@ Appchains provide the ultimate control over the logic that powers the runtime of
 ## 🟩 Developer tools & libraries for Substrate 
 ---
 ## 🟪 Build a NFT application using Unique Network SDK 
+### Deliverables
+- [x] Deploy your Appchain on Tanssi Network
+- [x] Pitch deck of your Appchain
+- [x] Demo of your Appchain functionalities
+### How to win this track? 
+- [x] Appchain is innovative 
+- [x] Appchain tackles specific problems
+
+### Description
+Unique Network is the next-generation NFT chain for advanced use cases and mass adoption and is an infrastructure for the next generation NFTs, offering developers independence from network-wide transaction fees and upgrades.
+
+Learn about projects built on top of Unique Network: https://unique.network/usecases/
+### Resources
+Unique Network provides various tools for application development.
+- [About Unique Network](https://unique.network/)
+- [Unique Network SDK](https://docs.unique.network/build/sdk/getting-started.html) for the most friendly developer experience and advanced capabilities.
+- [Unique Network EVM tools](https://docs.unique.network/build/evm/) if you want to use smart contracts in your application.
+- [Video: "Unique Network SDK Workshop"](https://www.youtube.com/watch?v=StfRap-dvks)
 ---
 ## 🟫 Build a smart contract application powered by [PHALA Phat Contract](https://phala.network/phat-contract) 
