@@ -18,6 +18,14 @@ In this track, we don't expect you to build a fully functional blockchain using 
 ### Resources
 - [Tutorial: Create your first runtime module](https://doc.deepernetwork.org/tutorials/v3/add-a-pallet/): Learn how to create your first [pallet-nicks](https://crates.io/crates/pallet-nicks) runtime module that allows you to assign a nick name for account on your Substrate-based blockchain. 
 - [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library?tab=readme-ov-file): If you have developed Solidity application before, you might be familiar with [OpenZeppelin](https://www.openzeppelin.com/) which offers standard contract  that help you to speed up the contract development process. In Substrate, we have ORML which contains a set of useful runtime modules.
+### Learn from other projects
+- [Chainlink Feed Pallet](https://github.com/smartcontractkit/chainlink-polkadot) - Chainlink feed token interface.
+- [Official in Substrate](https://github.com/paritytech/substrate/tree/master/frame) - Large collection, Parity maintained.
+- [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library) - Community maintained collection of Substrate runtime modules.
+- [Sunshine Bounty](https://github.com/sunshine-protocol/sunshine-bounty/tree/master/pallets) - Distributed autonomous organization (DAO) for administering a bounty program.
+- [Sunshine Identity](https://github.com/sunshine-protocol/sunshine-keybase/tree/master/identity/pallet) - Keybase-inspired identity management.
+- [Sunshine Faucet](https://github.com/sunshine-protocol/sunshine-keybase/tree/master/faucet/pallet) - Dispense resources for a development chain.
+- [RMRK Pallets](https://github.com/rmrk-team/rmrk-substrate) - Nested, conditional & Multi-resourced NFTs.
 ---
 ## 🟦 Write a new interactive tutorial for Polkadot development
 ### Deliverables
@@ -57,6 +65,17 @@ Appchains provide the ultimate control over the logic that powers the runtime of
 - [Video: "How to Deploy a ContainerChain on the Tanssi Dancebox Testnet"](https://www.youtube.com/watch?v=Ovasc7uAXpk)
 ---
 ## 🟩 Developer tools & libraries for Substrate 
+### Deliverables
+- [x] Application must be deployed or Libraries must be published on NPM or Cargo Crate Registry
+- [x] Pitch deck of your solution
+- [x] Demo of your application functionalities (video or website)
+### How to win this track? 
+- [x] Your solution is innovative 
+- [x] Your solution tackles specific problems
+### Description
+Build developer tools and libraries that support the Substrate development.
+### Resources
+- Discover [tool ecosystem in Substrate](https://github.com/substrate-developer-hub/awesome-substrate?tab=readme-ov-file#tools)
 ---
 ## 🟪 Build a NFT application using Unique Network SDK 
 ### Deliverables
