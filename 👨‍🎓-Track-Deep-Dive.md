@@ -1,11 +1,30 @@
-## 1. Develop a new Substrate runtime modules 🟧
+## 🟧 Develop a new Substrate runtime modules 
+### Deliverables
+- [x] Github repository contains your runtime module code
+- [x] Publish your runtime module to [Rust crate registry](https://crates.io/). [Learn from Tutorial](https://doc.rust-lang.org/cargo/reference/publishing.html).
+- [x] Write a test for your Pallet. [Learn from Tutorial](https://docs.substrate.io/reference/how-to-guides/testing/set-up-basic-tests/)
+### How to win this track? 
+- [x] Good documentation
+- [x] Solve a specific problem
+- [x] Quality code
+### Description
+In this track, we don't expect you to build a fully functional blockchain using Substrate but only a functional runtime module which solves a specific problems. If you are new to Polkadot and Substrate. Follow tutorials from the [official documentation](https://docs.substrate.io/quick-start/) or learn from the [Substrate Hackathon Knowledge Map](https://github.com/substrate-developer-hub/hackathon-knowledge-map) which contains many resources.
 
-## 2. Write a new interactive tutorial for Polkadot development. 🟦
+[Runtime modules](https://docs.substrate.io/reference/frame-pallets/) are core components of FRAME system in [Substrate Runtime development](https://docs.substrate.io/learn/runtime-development/). The FRAME development environment provides modules—called pallets—and support libraries that you can use, modify, and extend to build the runtime logic to suit the needs of your blockchain. Below are some examples:
+- [pallet-staking](https://crates.parity.io/pallet_staking/index.html) is used to manage funds at stake by network maintainers which is used to implement the Proof of Stake blockchain or NPOS (Nominated Proof of Stake) blockchain using Substrate. 
+- [pallet-evm](https://docs.rs/pallet-evm/latest/pallet_evm/) is the EVM module allows unmodified EVM code to be executed in a Substrate-based blockchain.
+- [pallet-nft](https://wiki.polkadot.network/docs/learn-nft-pallets) allow developers to easily implement NFT-related actions within their dApp.
 
-## 3. Light clients & Sidecar 🟨
+### Resources
+- [Tutorial: Create your first runtime module](https://doc.deepernetwork.org/tutorials/v3/add-a-pallet/): Learn how to create your first [pallet-nicks](https://crates.io/crates/pallet-nicks) runtime module that allows you to assign a nick name for account on your Substrate-based blockchain. 
+- [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library?tab=readme-ov-file): If you have developed Solidity application before, you might be familiar with [OpenZeppelin](https://www.openzeppelin.com/) which offers standard contract  that help you to speed up the contract development process. In Substrate, we have ORML which contains a set of useful runtime modules.
 
-## 4. Developer tools & libraries for Substrate 🟩
+## 🟦 Write a new interactive tutorial for Polkadot development
 
-## 5. Build a NFT application using Unique Network SDK 🟪
+## 🟨 Light clients & Sidecar 
+
+## 🟩 Developer tools & libraries for Substrate 
+
+## 🟪 Build a NFT application using Unique Network SDK 
  
-## 6. Build a smart contract application powered by [PHALA Phat Contract](https://phala.network/phat-contract) 🟫
+## 🟫 Build a smart contract application powered by [PHALA Phat Contract](https://phala.network/phat-contract) 
