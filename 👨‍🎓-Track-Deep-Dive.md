@@ -18,21 +18,42 @@ In this track, we don't expect you to build a fully functional blockchain using 
 ### Resources
 - [Tutorial: Create your first runtime module](https://doc.deepernetwork.org/tutorials/v3/add-a-pallet/): Learn how to create your first [pallet-nicks](https://crates.io/crates/pallet-nicks) runtime module that allows you to assign a nick name for account on your Substrate-based blockchain. 
 - [Open Runtime Module Library (ORML)](https://github.com/open-web3-stack/open-runtime-module-library?tab=readme-ov-file): If you have developed Solidity application before, you might be familiar with [OpenZeppelin](https://www.openzeppelin.com/) which offers standard contract  that help you to speed up the contract development process. In Substrate, we have ORML which contains a set of useful runtime modules.
-
+---
 ## 🟦 Write a new interactive tutorial for Polkadot development
 This track expects you to build an interactive tutorial that helps other developers to learn Polkadot technology easier. The tutorial can be about Polkadot SDK, XCM or Parachain Deployment...Let's be creative. 
-
+### Deliverables
+- [x] Github repository contains your tutorial documentation & code
+- [x] 💯 Bonus point for hosting your interactive tutorial on the live website. If yes, please submit with the URL to your project.
+### How to win this track? 
+- [x] Good documentation
+- [x] Good user experience and comprehensive content
 ### Resources
 - [dotcodeschool](https://dotcodeschool.com/courses): Dot Code School is an interactive online school that teaches you how to build meaningful web3 applications using the Polkadot SDK. Learn how to build your own custom blockchain from zero to one hundred.
 - [Rust State Machine](https://www.shawntabrizi.com/rust-state-machine-mdbook/#introduction-to-the-rust-state-machine): This tutorial tries to directly address this by having you build a completely vanilla Rust project which does all the same tricks as the Polkadot SDK, so you know first hand what is going on behind the scenes.
 - [Substrate Kitties](https://github.com/openguild-labs/substrate-kitties): Learn to build a NFT blockchain using Substrate
 - [Google Interactive Tutorials](https://techdevguide.withgoogle.com/resources/types/interactive-tutorial/?no-filter=true)
 - [Nominated Proof of Stake Blockchain Tutorial with Substrate](https://github.com/openguild-labs/substrate-npos): Guide you how to create a layer-1 blockchain using NPOS as a consensus mechanism. 
-
+---
 ## 🟨 Build an App chain on Tanssi Network
 
-## 🟩 Developer tools & libraries for Substrate 
+Tanssi is an appchain infrastructure protocol that makes deploying blockchains with custom logic specific to certain types of applications significantly easier than what is available today.
 
+Appchains provide the ultimate control over the logic that powers the runtime of the blockchain. Consequently, they offer an excellent way for projects to scale and build optimized solutions for their products, resulting in a superior user experience.
+
+### Deliverables
+- [x] Deploy your Appchain on Tanssi Network
+- [x] Pitch deck of your Appchain
+- [x] Demo of your Appchain functionalities
+### How to win this track? 
+- [x] Appchain is innovative 
+- [x] Appchain tackles specific problems
+### Resources
+- Learn more about [Appchain Development on Tanssi Network](https://docs.tanssi.network/learn/tanssi/overview/).
+- Learn more about [Technical Features of Tanssi](https://docs.tanssi.network/learn/tanssi/technical-features/)
+- [Video: "How to Deploy a ContainerChain on the Tanssi Dancebox Testnet"](https://www.youtube.com/watch?v=Ovasc7uAXpk)
+---
+## 🟩 Developer tools & libraries for Substrate 
+---
 ## 🟪 Build a NFT application using Unique Network SDK 
- 
+---
 ## 🟫 Build a smart contract application powered by [PHALA Phat Contract](https://phala.network/phat-contract) 
