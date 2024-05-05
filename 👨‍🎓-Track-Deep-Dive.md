@@ -43,6 +43,7 @@ This track expects you to build an interactive tutorial that helps other develop
 ### How to win this track? 
 - [x] Appchain is innovative 
 - [x] Appchain tackles specific problems
+- [x] Appchain must be built on Tanssi Network
 
 ### Description
 
@@ -59,12 +60,13 @@ Appchains provide the ultimate control over the logic that powers the runtime of
 ---
 ## 🟪 Build a NFT application using Unique Network SDK 
 ### Deliverables
-- [x] Deploy your Appchain on Tanssi Network
-- [x] Pitch deck of your Appchain
-- [x] Demo of your Appchain functionalities
+- [x] Deploy your application
+- [x] Pitch deck of your solution
+- [x] Demo of your application functionalities (video or website)
 ### How to win this track? 
-- [x] Appchain is innovative 
-- [x] Appchain tackles specific problems
+- [x] Your solution is innovative 
+- [x] Your solution tackles specific problems
+- [x] Required to use Unique Network technology
 
 ### Description
 Unique Network is the next-generation NFT chain for advanced use cases and mass adoption and is an infrastructure for the next generation NFTs, offering developers independence from network-wide transaction fees and upgrades.
@@ -77,4 +79,19 @@ Unique Network provides various tools for application development.
 - [Unique Network EVM tools](https://docs.unique.network/build/evm/) if you want to use smart contracts in your application.
 - [Video: "Unique Network SDK Workshop"](https://www.youtube.com/watch?v=StfRap-dvks)
 ---
-## 🟫 Build a smart contract application powered by [PHALA Phat Contract](https://phala.network/phat-contract) 
+## 🟫 Build an application powered by [Phala Network](https://phala.network) 
+### Deliverables
+- [x] Application must be functional on testnet
+- [x] Pitch deck of your solution
+- [x] Demo of your application functionalities (video or website)
+### How to win this track? 
+- [x] Your solution is innovative 
+- [x] Your solution tackles specific problems
+- [x] Required to use Phala Network technology
+### Description
+Phala Network is revolutionizing Web3 by providing dApp developers with an off-chain compute infrastructure that is truly decentralized and trustless. By connecting Smart Contracts to our off-chain programs called [Phat Contracts](https://phala-docs.vercel.app/developers/phat-contract/), developers can supercharge their dApps with seamless cross-chain integrations, connectivity to the internet, and heavy computation. Phat Contracts make your Smart Contracts even smarter, and can be integrated in minutes using our no-code developer experience [Phat Bricks](https://phala-docs.vercel.app/developers/bricks-and-blueprints/).
+### Resources
+- [PHALA SDK Documentation](https://phala-docs.vercel.app/jssdk/getting-started): The official way to integrate Phat Contract is with the [@phala/sdk](https://www.npmjs.com/package/@phala/sdk). It's based on Polkadot's @polkadot/api and @polkadot/api-contract. We suggest you let @phala/sdk manage these packages, so you don't have to include them in your package.json.
+- Learn about [Phat Contract](https://phala.network/phat-contract)
+- [Build your first AI Agent Contract](https://docs.phala.network/ai-agent-contract/getting-started/build-your-first-ai-agent-contract)
+- [Build your AI Agent Contract with OpenAI](https://docs.phala.network/ai-agent-contract/getting-started/build-your-ai-agent-contract-with-openai)
