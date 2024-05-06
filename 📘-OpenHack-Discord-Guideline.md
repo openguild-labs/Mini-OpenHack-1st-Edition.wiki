@@ -1,1 +1,1 @@
-Learn about discord
+Discord: https://discord.gg/YaZkrV6G64
