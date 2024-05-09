@@ -43,7 +43,7 @@ This track expects you to build an interactive tutorial that helps other develop
 - [Google Interactive Tutorials](https://techdevguide.withgoogle.com/resources/types/interactive-tutorial/?no-filter=true)
 - [Nominated Proof of Stake Blockchain Tutorial with Substrate](https://github.com/openguild-labs/substrate-npos): Guide you how to create a layer-1 blockchain using NPOS as a consensus mechanism. 
 ---
-## 🟨 Build an App chain on Tanssi Network
+## 🟨 Deploy an Appchain on DanceBox, Tanssi's Testnet
 ### Deliverables
 - [x] Deploy your Appchain on Tanssi Network
 - [x] Pitch deck of your Appchain
@@ -59,7 +59,10 @@ Tanssi is an appchain infrastructure protocol that makes deploying blockchains w
 
 Appchains provide the ultimate control over the logic that powers the runtime of the blockchain. Consequently, they offer an excellent way for projects to scale and build optimized solutions for their products, resulting in a superior user experience.
 
+Dancebox is the first public Tanssi TestNet and is designed to streamline the deployment of appchains. It allows teams to swiftly onboard and launch their appchains within minutes, providing a robust environment for testing and development.
+
 ### Resources
+- [Getting started with DanceBox](https://docs.tanssi.network/builders/tanssi-network/testnet/dancebox/)
 - Learn more about [Appchain Development on Tanssi Network](https://docs.tanssi.network/learn/tanssi/overview/).
 - Learn more about [Technical Features of Tanssi](https://docs.tanssi.network/learn/tanssi/technical-features/)
 - [Video: "How to Deploy a ContainerChain on the Tanssi Dancebox Testnet"](https://www.youtube.com/watch?v=Ovasc7uAXpk)
